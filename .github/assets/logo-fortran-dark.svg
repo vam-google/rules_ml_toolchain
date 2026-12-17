@@ -24,13 +24,19 @@
 
   <!-- Fortran single-component fill -->
   <rect x="129" y="171" width="254" height="254" rx="14" fill="#734F96" />
-  <!-- Bold slab-serif white F (optically centered at 256, 298) -->
-  <g fill="#FFFFFF" transform="translate(4 0)">
-    <rect x="205" y="228" width="32" height="142" rx="2" />
-    <rect x="191" y="220" width="124" height="26" rx="3" />
-    <rect x="293" y="220" width="22" height="44" rx="3" />
-    <rect x="225" y="285" width="70" height="24" rx="2" />
-    <rect x="276" y="275" width="20" height="44" rx="3" />
-    <rect x="191" y="354" width="66" height="22" rx="3" />
+  <!-- Balanced slab-serif white F (~108px tall, ~21px stem matching C++ weight) -->
+  <g fill="#FFFFFF">
+    <!-- Vertical stem -->
+    <rect x="224" y="250" width="21" height="96" rx="2" />
+    <!-- Top bar -->
+    <rect x="213" y="244" width="86" height="17" rx="2.5" />
+    <!-- Top-right downward serif -->
+    <rect x="284" y="244" width="15" height="31" rx="2.5" />
+    <!-- Middle crossbar -->
+    <rect x="236" y="290" width="49" height="16" rx="2" />
+    <!-- Middle crossbar right serif -->
+    <rect x="272" y="283" width="14" height="30" rx="2.5" />
+    <!-- Bottom foot serif -->
+    <rect x="213" y="336" width="45" height="16" rx="2.5" />
   </g>
 </svg>
